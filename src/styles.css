@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light;
+  --bg: #f7e08f;
+  --card: rgba(255, 255, 255, .45);
+  --text: #ac0a11;
+  --muted: #606e36;
+  --accent: #ac0a11;
+  --accent2: #606e36;
+  --coral: #d5585c;
+  --border: #dc9f9f;
+  --soft: #798062;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.logo {
+  display: block;
+  width: 62%;
+  max-width: 260px;
+  height: auto;
+  margin: 4px auto 6px;
+}
+
+h1 {
+  margin: 4px 0;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.status {
+  margin-bottom: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.status b { color: var(--text); }
+
+.card {
+  margin-bottom: 14px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.leituras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.valor {
+  font-size: 2.4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.valor small {
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.rotulo {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #f7e08f;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.verde {
+  background: var(--accent2);
+  color: #f7e08f;
+}
+
+button.contorno {
+  border: 2px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+}
+
+button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.botoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.estado {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.estado i {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  border-radius: 50%;
+  background: var(--soft);
+}
+
+.estado.aberta i {
+  background: var(--coral);
+  box-shadow: 0 0 10px var(--coral);
+}
+
+.aviso {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 380px) {
+  .app { padding: 12px; }
+  .valor { font-size: 2rem; }
+  .botoes { gap: 8px; }
+}
